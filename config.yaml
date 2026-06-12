@@ -1,0 +1,13 @@
+app:
+  name: "final app"
+  debug: true
+  debug_again: "yes"
+  port: eighty
+database:
+  host: localhost
+  user: root
+  password: root
+cache:
+  ttl: -1
+  driver: file_or_redis_or_excel
+

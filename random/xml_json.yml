@@ -1,0 +1,4 @@
+json: "{xml: '<root>true</root>'}"
+xml: "{\"yaml\":\"maybe\"}"
+array: no
+

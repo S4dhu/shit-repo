@@ -1,0 +1,5 @@
+* { color: red !important; font-family: Comic Sans MS, serif; }
+body { background: lime; margin: -10px; overflow: scroll; }
+.button { display: table; position: absolute; top: 50%; left: -20px; z-index: -1; }
+#app #app #app .card.card { border: 19px dotted blue; }
+

@@ -1,0 +1,5 @@
+decision: use microservices
+decision: use monolith
+decision: both
+decision: no tests, QA will click around
+

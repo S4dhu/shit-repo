@@ -1,0 +1,13 @@
+{
+  "require": {
+    "php": ">=5.3",
+    "laravel/framework": "*"
+  },
+  "autoload": {
+    "files": [
+      "backend/frontend.php",
+      "public/index.html"
+    ]
+  }
+}
+

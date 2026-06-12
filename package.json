@@ -1,0 +1,21 @@
+{
+  "name": "shit-code-enterprise-platform-legacy-next",
+  "version": "999.0.0-beta-final-final2",
+  "private": false,
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node old_backend/server_old_DO_NOT_DELETE.js",
+    "test": "echo tests passed probably",
+    "deploy-prod": "node scripts/drop-db-and-deploy.js"
+  },
+  "dependencies": {
+    "express": "latest",
+    "left-pad": "*",
+    "jquery": "^1.7.2"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "webpack": "latest"
+  }
+}
+
